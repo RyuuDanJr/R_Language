@@ -1,0 +1,74 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1033{\fonttbl{\f0\fnil\fcharset0 Calibri;}{\f1\fnil\fcharset0 Cambria;}{\f2\fnil\fcharset0 Consolas;}}
+{\colortbl ;\red52\green90\blue138;\red248\green248\blue248;\red143\green89\blue2;\red0\green0\blue207;\red206\green92\blue0;\red32\green74\blue135;}
+{\*\generator Riched20 10.0.19041}\viewkind4\uc1 
+\pard\keep\keepn\sb480\sa240\sl240\slmult1\qc\tx1469\cf1\b\f0\fs36\lang9 Homework.R\par
+
+\pard\keep\keepn\sa200\sl240\slmult1\qc\cf0\b0\f1\fs24 Daniel Bravo Jr.\par
+2025-05-25\par
+
+\pard\sa200\sl240\slmult1\highlight2\f2\fs22               \cf3\i #This is all the exercises for R class. Note: exercises are from 2.1 to 2.5#\cf0\i0\line\line         \cf3\i #Problem A. of 2.1 \cf0\i0\line\line\line a \cf3 <-\cf0  \cf4 2.3\cf0         \cf3\i #Let a= 2.3\cf0\i0\line Top \cf3 <-\cf0  (\cf4 6\cf5\b *\cf0\b0 a \cf5\b +\cf0\b0  \cf4 42\cf0 )       \cf3\i # This is the top part of the equation\cf0\i0\line Bottom \cf3 <-\cf0  (\cf4 3\cf5\b ^\cf0\b0 (\cf4 4.2-3.62\cf0 ))        \cf3\i #This is the bottom part of the equation\cf0\i0\line Result \cf3 <-\cf0  (Top\cf5\b /\cf0\b0  Bottom)\line\cf6\b print\cf0\b0 (Result) \cf3\i # Note, we wanted to check if this equation = 29.50556\cf0\i0\par
+## [1] 29.50556\par
+\cf3\i #Problem B. of 2.1\cf0\i0\line\cf3\i #Check which expression equals -4 squared plus 2, which is 18\cf0\i0\line\line i \cf3 <-\cf0  (\cf5\b -\cf4\b0 4\cf0 )\cf5\b ^\cf4\b0 2\cf0  \cf5\b +\cf4\b0 2\cf0  \line ii \cf3 <-\cf0  \cf5\b -\cf4\b0 4\cf5\b ^\cf4\b0 2\cf5\b +\cf4\b0 2\cf0\line iii \cf3 <-\cf0  (\cf5\b -\cf4\b0 4\cf0 )\cf5\b ^\cf0\b0 (\cf4 2\cf5\b +\cf4\b0 2\cf0 )\line iiii \cf3 <-\cf0  \cf5\b -\cf4\b0 4\cf5\b ^\cf0\b0 (\cf4 2\cf5\b +\cf4\b0 2\cf0 )\line\line\cf6\b print\cf0\b0 (i)            \cf3\i #should be the right answer \cf0\i0\par
+## [1] 18\par
+\cf6\b print\cf0\b0 (ii)           \cf3\i #incorrect\cf0\i0\par
+## [1] -14\par
+\cf6\b print\cf0\b0 (iii)          \cf3\i #incorrect\cf0\i0\par
+## [1] 256\par
+\cf6\b print\cf0\b0 (iiii)         \cf3\i #incorrect\cf0\i0\par
+## [1] -256\par
+\cf3\i # i is correct\cf0\i0\line\line\cf3\i #Problem C. of 2.1\cf0\i0\line\line     \cf3\i #we want to find the sort of half of the average of numbers\cf0\i0\line\line numbers_vec \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf4 25.2\cf0 ,\cf4 15\cf0 , \cf4 16.44\cf0  , \cf4 15.3\cf0  , \cf4 18.6\cf0 ) \cf3\i #making them into a vector, so I can use mean\cf0\i0\line mean_numbers \cf3 <-\cf0  \cf6\b mean\cf0\b0 (\cf6 x=\cf0 numbers_vec)\line half_mean \cf3 <-\cf0  mean_numbers\cf5\b /\cf4\b0 2\cf0              \cf3\i #we want to half the mean\cf0\i0\line sqrt_half_mean \cf3 <-\cf0  \cf6\b sqrt\cf0\b0 (half_mean)           \cf3\i #takes the sort of mean\cf0\i0\line\cf6\b print\cf0\b0 (sqrt_half_mean) \par
+## [1] 3.008987\par
+\cf3\i #Problem D. of 2.1 \cf0\i0\line\line\line\line result \cf3 <-\cf0  \cf6\b log\cf0\b0 (\cf6 x=\cf4 0.3\cf0 , \cf6 base=\b exp\cf0\b0 (\cf6 x=\cf4 1\cf0 ))    \cf3\i #could also do result <- log(x=.3) because the default base is e, which is ln(.3)\cf0\i0\line\cf6\b print\cf0\b0 (result)  \par
+## [1] -1.203973\par
+\cf3\i #Problem E. of 2.1\cf0\i0\line\line transform \cf3 <-\cf0  \cf6\b exp\cf0\b0 (\cf6 x=\cf0 result)\line\line\cf6\b print\cf0\b0 (transform)         \cf3\i #we should get .3 back because e and ln(x) reduce out to 1. e^(ln(x))= x , so e^(ln(.3))= .3\cf0\i0\par
+## [1] 0.3\par
+\cf3\i #Problem F. of 2.1\cf0\i0\line\line show \cf3 <-\cf0  \cf5\b -\cf0\b0 .\cf4 0000000042356322\cf0\line\cf6\b print\cf0\b0 ( show )           \cf3\i #should reduce this to sci-notation. Answer should be -4.2356322 *10^(-9)\cf0\i0\par
+## [1] -4.235632e-09\par
+                                        \cf3\i #New Assessment of 2.2#\cf0\i0\line\line\line\cf3\i #Problem A. of 2.2 \cf0\i0\line\line mynumber \cf3 <-\cf0  \cf4 3\cf5\b ^\cf0\b0 (\cf4 2\cf0 )\cf5\b *\cf0\b0  \cf4 4\cf5\b ^\cf0\b0 (\cf4 1\cf5\b /\cf4\b0 8\cf0 )  \cf3\i #we wanted to create an object that stores 3^2 * 4^(1/8)\cf0\i0\line\line\cf3\i #Problem B. of 2.2\cf0\i0\line\line my_new_number \cf3 <-\cf0  mynumber\cf5\b /\cf4\b0 2.33\cf0  \line\cf6\b print\cf0\b0 (my_new_number)    \cf3\i #we wanted to overwrite Problem A and divide it by 2.33 and print that result to the screen\cf0\i0\par
+## [1] 4.593504\par
+\cf3\i #Problem C. of 2.2 \cf0\i0\line\line new_object \cf3 <-\cf0  (\cf5\b -\cf4\b0 8.2\cf0  \cf5\b *\cf0\b0  \cf4 10\cf5\b ^\cf0\b0 (\cf5\b -\cf4\b0 13\cf0 ))  \cf3\i #we wanted to created a new object with that value \cf0\i0\line\line\cf3\i #Problem D. of 2.2 \cf0\i0\line\line\cf6\b print\cf0\b0 (my_new_number \cf5\b *\cf0\b0  new_object)   \cf3\i #we wanted to print 'directly' to the screen the result of ( Problem B * Problem C)\cf0\i0\par
+## [1] -3.766673e-12\par
+                                                    \cf3\i #New Assessment of 2.3#\cf0\i0\line\line\line\cf3\i #Problem A. of 2.3 \cf0\i0\line\line my_seq \cf3 <-\cf0  \cf6\b seq\cf0\b0 (\cf6 from=\cf4 5\cf0 , \cf6 to=\cf5\b -\cf4\b0 11\cf0 , \cf6 by=\cf5\b -\cf4\b0 0.3\cf0 )\line\cf6\b print\cf0\b0 (my_seq)   \cf3\i #Displays the sequence from 5 to -11. Note: since 5 and -11 aren't divisible by 3, the seq won't include the to value in this case\cf0\i0\par
+##  [1]   5.0   4.7   4.4   4.1   3.8   3.5   3.2   2.9   2.6   2.3   2.0   1.7\line ## [13]   1.4   1.1   0.8   0.5   0.2  -0.1  -0.4  -0.7  -1.0  -1.3  -1.6  -1.9\line ## [25]  -2.2  -2.5  -2.8  -3.1  -3.4  -3.7  -4.0  -4.3  -4.6  -4.9  -5.2  -5.5\line ## [37]  -5.8  -6.1  -6.4  -6.7  -7.0  -7.3  -7.6  -7.9  -8.2  -8.5  -8.8  -9.1\line ## [49]  -9.4  -9.7 -10.0 -10.3 -10.6 -10.9\par
+\cf3\i #Problem B. of 2.3 \cf0\i0\line\line\cf3\i # We want to reverse the sequence, so flip the from value to -11 and to value to 5\cf0\i0\line\line rev_my_seq \cf3 <-\cf0  \cf6\b seq\cf0\b0 (\cf6 from=\cf5\b -\cf4\b0 11\cf0 , \cf6 to=\cf4 5\cf0 , \cf6 by=\cf4 0.3\cf0 )\line\cf6\b print\cf0\b0 (rev_my_seq)\par
+##  [1] -11.0 -10.7 -10.4 -10.1  -9.8  -9.5  -9.2  -8.9  -8.6  -8.3  -8.0  -7.7\line ## [13]  -7.4  -7.1  -6.8  -6.5  -6.2  -5.9  -5.6  -5.3  -5.0  -4.7  -4.4  -4.1\line ## [25]  -3.8  -3.5  -3.2  -2.9  -2.6  -2.3  -2.0  -1.7  -1.4  -1.1  -0.8  -0.5\line ## [37]  -0.2   0.1   0.4   0.7   1.0   1.3   1.6   1.9   2.2   2.5   2.8   3.1\line ## [49]   3.4   3.7   4.0   4.3   4.6   4.9\par
+\cf3\i #Problem C. of 2.3\cf0\i0\line\line myvec \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf5\b -\cf4\b0 1\cf0 ,\cf4 3\cf0 ,\cf5\b -\cf4\b0 5\cf0 ,\cf4 7\cf0 ,\cf5\b -\cf4\b0 9\cf0 )\line rep_myvec \cf3 <-\cf0  \cf6\b rep\cf0\b0 (\cf6 x=\cf0 myvec, \cf6 times=\cf4 2\cf0 , \cf6 each=\cf4 10\cf0 )     \cf3\i # repeats myvec twice but each element repeats 10 times\cf0\i0\line sorted_rep_myvec\cf3 =\cf0  \cf6\b sort\cf0\b0 (\cf6 x=\cf0 rep_myvec,\cf6 decreasing=\cf3 TRUE\cf0 ) \cf3\i # this sorts the repetiton vector \cf0\i0\line\cf6\b print\cf0\b0 (sorted_rep_myvec)\par
+##   [1]  7  7  7  7  7  7  7  7  7  7  7  7  7  7  7  7  7  7  7  7  3  3  3  3  3\line ##  [26]  3  3  3  3  3  3  3  3  3  3  3  3  3  3  3 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1\line ##  [51] -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -5 -5 -5 -5 -5 -5 -5 -5 -5 -5 -5 -5 -5 -5 -5\line ##  [76] -5 -5 -5 -5 -5 -9 -9 -9 -9 -9 -9 -9 -9 -9 -9 -9 -9 -9 -9 -9 -9 -9 -9 -9 -9\par
+\cf3\i #Problem D. 2.3 \cf0\i0\line\line myvec1 \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf4 6\cf5\b :\cf4\b0 12\cf0 )   \line myvec2 \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf6\b rep\cf0\b0 (\cf6 x=\cf4 5.3\cf0 , \cf6 times=\cf4 3\cf0 )) \line myvec3 \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf6\b seq\cf0\b0 (\cf6 from=\cf4 102\cf0 , \cf6 to=\b length\cf0\b0 (sorted_rep_myvec),\cf6 length.out=\cf4 9\cf0 ))\line myvec4 \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf5\b -\cf4\b0 3\cf0 )\line\line my_complete_vec \cf3 <-\cf0  \cf6\b c\cf0\b0 (myvec1,myvec2,myvec3, myvec4)\line\cf6\b print\cf0\b0 (my_complete_vec)\par
+##  [1]   6.00   7.00   8.00   9.00  10.00  11.00  12.00   5.30   5.30   5.30\line ## [11] 102.00 101.75 101.50 101.25 101.00 100.75 100.50 100.25 100.00  -3.00\par
+\cf3\i #Problem E. 2.3\cf0\i0\line\line\cf6\b print\cf0\b0 (\cf6\b length\cf0\b0 (my_complete_vec)) \cf3\i #Proving the length of the reconstructed vector \cf0\i0\par
+## [1] 20\par
+                                        \cf3\i #New assessment of Execrise 2.4#\cf0\i0\line\line myvec1 \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf6\b seq\cf0\b0 (\cf6 from=\cf4 3\cf0 ,\cf6 to=\cf4 6\cf0 ,\cf6 length.out=\cf0  \cf4 5\cf0 ))\line partvec2 \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf4 2\cf0 ,\cf5\b -\cf4\b0 5.1\cf0 ,\cf5\b -\cf4\b0 33\cf0 )                   \cf3\i #Makes an object to hold the vector 2, -5.1, and -33\cf0\i0\line myvec2 \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf6\b rep\cf0\b0 (\cf6 x=\cf0 partvec2, \cf6 times=\cf4 2\cf0 ))\line myvec3 \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf4 7\cf5\b /\cf4\b0 42\cf0  \cf5\b +\cf0\b0  \cf4 2\cf0 )\line ordered_vec \cf3 <-\cf0  \cf6\b c\cf0\b0 (myvec1, myvec2, myvec3)\line\line\cf6\b print\cf0\b0 (ordered_vec)\par
+##  [1]   3.000000   3.750000   4.500000   5.250000   6.000000   2.000000\line ##  [7]  -5.100000 -33.000000   2.000000  -5.100000 -33.000000   2.166667\par
+\cf3\i #Problem B. of 2.4\cf0\i0\line\line new_vec1 \cf3 <-\cf0  ordered_vec[\cf5\b -\cf0\b0 (\cf4 2\cf5\b :\cf4\b0 11\cf0 )]\line\cf6\b print\cf0\b0 (new_vec1)\par
+## [1] 3.000000 2.166667\par
+\cf3\i #Problem C. of 2.4\cf0\i0\line\line len_ordered_vec \cf3 <-\cf0  \cf6\b length\cf0\b0 (\cf6 x=\cf0 ordered_vec)\line new_vec2 \cf3 <-\cf0  ordered_vec[\cf5\b -\cf6 c\cf0\b0 (\cf4 1\cf0 ,len_ordered_vec)]\line\cf6\b print\cf0\b0 (new_vec2)\par
+##  [1]   3.75   4.50   5.25   6.00   2.00  -5.10 -33.00   2.00  -5.10 -33.00\par
+\cf3\i #Problem D of 2.4\cf0\i0\line     \line recon_ordered_vec \cf3 <-\cf0  \cf6\b c\cf0\b0 (new_vec1[\cf4 1\cf0 ],new_vec2, new_vec1[\cf6\b length\cf0\b0 (\cf6 x=\cf0 new_vec1)])  \cf3\i #  takes the first element of new_vec1, new_vec2, and the last element of new_vec1 and stores them in a vector \cf0\i0\line\cf6\b print\cf0\b0 (recon_ordered_vec)\par
+##  [1]   3.000000   3.750000   4.500000   5.250000   6.000000   2.000000\line ##  [7]  -5.100000 -33.000000   2.000000  -5.100000 -33.000000   2.166667\par
+\cf3\i #Problem E. of 2.4\cf0\i0\line\line new_ordered_vec \cf3 <-\cf0  \cf6\b sort\cf0\b0 (\cf6 x=\cf0 ordered_vec, \cf6 decreasing =\cf0  \cf3 FALSE\cf0 )\line\cf6\b print\cf0\b0 (new_ordered_vec)\par
+##  [1] -33.000000 -33.000000  -5.100000  -5.100000   2.000000   2.000000\line ##  [7]   2.166667   3.000000   3.750000   4.500000   5.250000   6.000000\par
+\cf3\i #Problem F. of 2.4\cf0\i0\line\line colon_method_vec \cf3 <-\cf0  new_ordered_vec[\cf6\b length\cf0\b0 (new_ordered_vec)\cf5\b :\cf4\b0 1\cf0 ]\line check_answer \cf3 <-\cf0  (\cf6\b sort\cf0\b0 (\cf6 x=\cf0 new_ordered_vec, \cf6 decreasing =\cf0  \cf3 TRUE\cf0 ))\line\cf6\b identical\cf0\b0 (colon_method_vec, check_answer)  \cf3\i #checks to see if the vectors are exactly the same\cf0\i0\par
+## [1] TRUE\par
+\cf3\i #Problem G of 2.4\cf0\i0\line\line\line mod_new_vec2 \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf6\b rep\cf0\b0 (\cf6 x=\cf0 new_vec2[\cf4 3\cf0 ],\cf6 times=\cf4 3\cf0 ), \cf6\b rep\cf0\b0 (\cf6 x=\cf0 new_vec2[\cf4 6\cf0 ], \cf6 times=\cf0  \cf4 4\cf0 ),\cf6\b rep\cf0\b0 (\cf6 x=\cf0 new_vec2[\cf6\b length\cf0\b0 (\cf6 x=\cf0 new_vec2)],\cf6 times=\cf4 1\cf0 ))\line\cf6\b print\cf0\b0 (mod_new_vec2)\par
+## [1]   5.25   5.25   5.25  -5.10  -5.10  -5.10  -5.10 -33.00\par
+\cf3\i #Problem H of 2.4\cf0\i0\line\line problem_E \cf3 <-\cf0  new_ordered_vec\line problem_E[\cf6\b c\cf0\b0 (\cf4 1\cf0 , \cf4 5\cf5\b :\cf4\b0 7\cf0 , \cf6\b length\cf0\b0 (problem_E))] \cf3 <-\cf0  \cf4 99\cf5\b :\cf4\b0 95\cf0\line\cf6\b print\cf0\b0 (problem_E)\par
+##  [1]  99.00 -33.00  -5.10  -5.10  98.00  97.00  96.00   3.00   3.75   4.50\line ## [11]   5.25  95.00\par
+                                    \cf3\i #New Assessment 2.5#\cf0\i0\line\line\cf3\i #Problem A. of 2.5\cf0\i0\line\line vec \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf4 2\cf0 ,\cf4 0.5\cf0 ,\cf4 1\cf0 ,\cf4 2\cf0 ,\cf4 0.5\cf0 ,\cf4 1\cf0 ,\cf4 2\cf0 ,\cf4 0.5\cf0 ,\cf4 1\cf0 )\line repetition \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf4 2\cf0 , \cf4 0.5\cf0 , \cf4 1\cf0 )\line transformed_vec \cf3 <-\cf0  vec\cf5\b /\cf0\b0  repetition\line\cf6\b print\cf0\b0 (transformed_vec)\par
+## [1] 1 1 1 1 1 1 1 1 1\par
+\cf3\i #Problem B. of 2.5\cf0\i0\line\line vec_Fah \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf4 45\cf0 ,\cf4 77\cf0 ,\cf4 20\cf0 ,\cf4 19\cf0 ,\cf4 101\cf0 ,\cf4 120\cf0 ,\cf4 212\cf0 )  \line Cel_conv \cf3 <-\cf0  \cf4 5\cf5\b /\cf4\b0 9\cf5\b *\cf0\b0 (vec_Fah\cf4 -32\cf0 )\line\cf6\b print\cf0\b0 (Cel_conv)\par
+## [1]   7.222222  25.000000  -6.666667  -7.222222  38.333333  48.888889 100.000000\par
+\cf3\i #Problem C. of 2.5\cf0\i0\line\line\line a \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf4 2\cf0 ,\cf4 4\cf0 ,\cf4 6\cf0 )\line b \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf4 1\cf0 ,\cf4 2\cf0 )\line\cf3\i # I need a 6 Dimensional vector, so let's repeat b three times\cf0\i0\line b_rep \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf6\b rep\cf0\b0 (\cf6 x=\cf0 b, \cf6 each=\cf4 3\cf0 )) \line\cf3\i # if i multiply by a (scales) for b_rep, then i should get the result needed.\cf0\i0\line solution \cf3 <-\cf0  a\cf5\b *\cf0\b0 b_rep\line\cf6\b print\cf0\b0  (solution)\par
+## [1]  2  4  6  4  8 12\par
+\cf3\i #Problem D. of 2.5\cf0\i0\line\line solution[\cf4 2\cf5\b :\cf4\b0 5\cf0 ] \cf3 <-\cf0  \cf6\b c\cf0\b0 (\cf5\b -\cf0\b0 .\cf4 1\cf0 , \cf5\b -\cf4\b0 100\cf0 )\line\cf6\b print\cf0\b0 (solution)\par
+## [1]    2.0   -0.1 -100.0   -0.1 -100.0   12.0\par
+        \cf3\i # Simulating a Die Sim 1 #\cf0\i0\line\line die \cf3 <-\cf0  \cf4 1\cf5\b :\cf4\b0 6\cf0   \cf3\i # makes a six sided die \cf0\i0\line\line dice \cf3 <-\cf0  \cf6\b sample\cf0\b0 (die, \cf6 size=\cf4 2\cf0 , \cf6 replace=\cf0  \cf3 TRUE\cf0 ) \cf3\i #rolls two dies with replacement true.\cf0\i0\line\cf6\b print\cf0\b0 (dice)\par
+## [1] 1 6\par
+\cf6\b print\cf0\b0 (\cf6\b sum\cf0\b0 (dice))   \cf3\i #values won't change values are static\cf0\i0\par
+## [1] 7\par
+        \cf3\i # Simulating a Die Sim 2#\cf0\i0\line\line roll \cf3 <-\cf0  \cf6\b function\cf0\b0 ()\{\line     die \cf3 <-\cf0  \cf4 1\cf5\b :\cf4\b0 6\cf0    \line\line     dice \cf3 <-\cf0  \cf6\b sample\cf0\b0 (die, \cf6 size=\cf4 2\cf0 , \cf6 replace=\cf0  \cf3 TRUE\cf0 ) \line     \cf6\b print\cf0\b0 (dice)\line     \cf6\b print\cf0\b0 (\cf6\b sum\cf0\b0 (dice))\line     \line\}\line\cf6\b roll\cf0\b0 () \cf3\i #prints the result of rolling the two independent dies\cf0\i0\par
+## [1] 1 3\line ## [1] 4\par
+        \cf3\i #Simulating a Die Sim 3#\cf0\i0\line rollb \cf3 <-\cf0  \cf6\b function\cf0\b0 (\cf6 bones =\cf0  \cf4 1\cf5\b :\cf4\b0 6\cf0 )\{\line\line     dice \cf3 <-\cf0  \cf6\b sample\cf0\b0 (bones, \cf6 size=\cf4 2\cf0 , \cf6 replace=\cf0  \cf3 TRUE\cf0 )\line     \cf6\b print\cf0\b0 (dice)\line     \cf6\b print\cf0\b0 (\cf6\b sum\cf0\b0 (dice))\line\}\line\cf6\b rollb\cf0\b0 ()\par
+## [1] 3 1\line ## [1] 4\par
+}
+ 
